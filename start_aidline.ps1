@@ -1,0 +1,3 @@
+$root=$PSScriptRoot
+Start-Process powershell -ArgumentList '-NoExit','-Command',"cd '$root\backend'; if (!(Test-Path .venv)) { python -m venv .venv }; .\.venv\Scripts\Activate.ps1; python -m pip install -r requirements.txt; if (!(Test-Path .env)) { Copy-Item .env.example .env }; alembic upgrade head; python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload --env-file .env"
+Start-Process powershell -ArgumentList '-NoExit','-Command',"cd '$root\frontend'; if (!(Test-Path .env)) { Copy-Item .env.example .env }; if (!(Test-Path node_modules)) { npm install }; npm run dev -- --host 0.0.0.0"

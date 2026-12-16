@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "AidLine Emergency Response",
+  "short_name": "AidLine",
+  "description": "Emergency response coordination for citizens, operators and responders.",
+  "start_url": "/victim",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f0e5",
+  "theme_color": "#082f32",
+  "icons": [
+    { "src": "/aidline-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,66 @@
+/* ============================================================
+   AidLine Design Tokens
+   Premium, calm, emergency-ready. Teal for system state, red
+   reserved for danger/critical/SOS only. Cream as brand canvas.
+   ============================================================ */
+:root {
+  /* Color */
+  --al-canvas: #F6F0E5;
+  --al-surface: #FFFDF8;
+  --al-surface-raised: #FFFFFF;
+  --al-teal-deep: #052F2D;
+  --al-teal-dark: #083F3D;
+  --al-teal: #0B7773;
+  --al-teal-bright: #1C9B94;
+  --al-teal-soft: #DCEDEA;
+  --al-cream-muted: #EEE5D6;
+  --al-text: #173634;
+  --al-text-secondary: #6F807D;
+  --al-border: #D9DED8;
+  --al-success: #2F8C68;
+  --al-warning: #D99B38;
+  --al-critical: #CE4A46;
+
+  /* Elevation: thin borders + soft shadow, never heavy drop shadows */
+  --al-shadow-sm: 0 1px 2px rgba(8, 63, 61, 0.06), 0 1px 1px rgba(8, 63, 61, 0.04);
+  --al-shadow-md: 0 4px 16px rgba(8, 63, 61, 0.08), 0 1px 3px rgba(8, 63, 61, 0.06);
+  --al-shadow-lg: 0 12px 32px rgba(8, 63, 61, 0.12), 0 2px 6px rgba(8, 63, 61, 0.06);
+  --al-shadow-focus: 0 0 0 3px rgba(28, 155, 148, 0.28);
+
+  /* Radius: intentional, not "everything is a pill" */
+  --al-radius-sm: 6px;
+  --al-radius-md: 10px;
+  --al-radius-lg: 16px;
+  --al-radius-pill: 999px;
+
+  /* Spacing scale (4px base) */
+  --al-space-1: 4px;
+  --al-space-2: 8px;
+  --al-space-3: 12px;
+  --al-space-4: 16px;
+  --al-space-5: 24px;
+  --al-space-6: 32px;
+  --al-space-7: 48px;
+  --al-space-8: 64px;
+
+  /* Typography */
+  --al-font-display: 'Fraunces', 'Iowan Old Style', 'Georgia', serif;
+  --al-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --al-font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+
+  /* Motion */
+  --al-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --al-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --al-dur-fast: 120ms;
+  --al-dur-base: 200ms;
+  --al-dur-slow: 360ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --al-dur-fast: 0ms;
+    --al-dur-base: 0ms;
+    --al-dur-slow: 0ms;
+  }
+  * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
